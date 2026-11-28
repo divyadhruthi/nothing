@@ -15,7 +15,7 @@
         "streamlit"
       ],
       "stargazers_count": 0,
-      "updated_at": "2026-11-28T10:35:20Z",
+      "updated_at": "2026-11-28T12:48:28Z",
       "pushed_at": "2026-11-28T09:56:20Z",
       "overview": "A Retrieval-Augmented Generation (RAG) HR policy chatbot built with Streamlit, LangChain, Hugging Face (all-MiniLM-L6-v2) embeddings, FAISS, and Groq…",
       "readmeSha": "31abc60773373f6c45b9383d71d6dde901220e50",
@@ -26,7 +26,7 @@
       "description": "Interactive 1D Silicon PN-junction depletion width simulator built with HTML5 Canvas and a unit-tested JavaScript physics module.",
       "html_url": "https://github.com/svrkishore-glitch/Physics_project",
       "homepage": "https://svrkishore-glitch.github.io/Physics_project/",
-      "language": "HTML",
+      "language": "JavaScript",
       "topics": [
         "github-pages",
         "html5-canvas",
@@ -35,11 +35,51 @@
         "semiconductor"
       ],
       "stargazers_count": 1,
-      "updated_at": "2026-11-28T10:06:16Z",
+      "updated_at": "2026-11-28T11:04:38Z",
       "pushed_at": "2026-11-28T10:04:34Z",
       "overview": "Interactive 1D Silicon PN-junction depletion region simulator built with HTML5 Canvas and vanilla JavaScript, accompanied by a standalone unit-tested physics…",
       "readmeSha": "18c672fe532b6151eb894dbc93ad926626d3f027",
       "readmePushedAt": "2026-11-28T10:04:34Z"
+    },
+    {
+      "name": "ClamIQ",
+      "description": "Static browser quiz and camera-preview focus prototype using vanilla JavaScript, curated topic banks, and Node unit tests.",
+      "html_url": "https://github.com/svrkishore-glitch/ClamIQ",
+      "homepage": "https://svrkishore-glitch.github.io/ClamIQ/",
+      "language": "JavaScript",
+      "topics": [
+        "github-pages",
+        "html5",
+        "javascript",
+        "quiz-app",
+        "webrtc"
+      ],
+      "stargazers_count": 1,
+      "updated_at": "2026-11-28T11:00:02Z",
+      "pushed_at": "2026-11-28T09:59:59Z",
+      "overview": "A standalone browser-based quiz application built with HTML5, CSS3, and modular ES6 JavaScript, featuring curated 10-question banks across 8 topics…",
+      "readmeSha": "2d440c0435534acee1f08bffd4d64fdff146b521",
+      "readmePushedAt": "2026-11-28T09:59:59Z"
+    },
+    {
+      "name": "portfolio",
+      "description": "Developer portfolio with modular UI, curated project metadata, and automated GitHub and coding-profile sync.",
+      "html_url": "https://github.com/svrkishore-glitch/portfolio",
+      "homepage": "https://svrkishore-glitch.github.io/portfolio/",
+      "language": "JavaScript",
+      "topics": [
+        "github-actions",
+        "github-pages",
+        "javascript",
+        "portfolio",
+        "python"
+      ],
+      "stargazers_count": 1,
+      "updated_at": "2026-11-28T10:39:33Z",
+      "pushed_at": "2026-11-28T10:08:23Z",
+      "overview": "Static personal developer portfolio showcasing featured backend, full-stack, and applied AI projects alongside synced coding profile snapshots (GitHub…",
+      "readmeSha": "260c39056a3a2c95feccdafcb571699966f763ea",
+      "readmePushedAt": "2026-11-28T10:08:23Z"
     },
     {
       "name": "backend_lab",
@@ -80,26 +120,6 @@
       "overview": "A Streamlit + Groq prototype that collects pulse check-in ratings (workload, mood, growth, open feedback), analyzes disengagement/retention risk signals using…",
       "readmeSha": "65fbd66baca49611e78a129c562ef6f721d8b7c0",
       "readmePushedAt": "2026-11-28T10:00:04Z"
-    },
-    {
-      "name": "ClamIQ",
-      "description": "Static browser quiz and camera-preview focus prototype using vanilla JavaScript, curated topic banks, and Node unit tests.",
-      "html_url": "https://github.com/svrkishore-glitch/ClamIQ",
-      "homepage": "https://svrkishore-glitch.github.io/ClamIQ/",
-      "language": "HTML",
-      "topics": [
-        "github-pages",
-        "html5",
-        "javascript",
-        "quiz-app",
-        "webrtc"
-      ],
-      "stargazers_count": 1,
-      "updated_at": "2026-11-28T10:06:10Z",
-      "pushed_at": "2026-11-28T09:59:59Z",
-      "overview": "A standalone browser-based quiz application built with HTML5, CSS3, and modular ES6 JavaScript, featuring curated 10-question banks across 8 topics…",
-      "readmeSha": "2d440c0435534acee1f08bffd4d64fdff146b521",
-      "readmePushedAt": "2026-11-28T09:59:59Z"
     },
     {
       "name": "AI-News-Automation-Workflow-n8n-Gemini-",
@@ -182,26 +202,6 @@
       "readmePushedAt": "2026-11-28T09:46:23Z"
     },
     {
-      "name": "portfolio",
-      "description": "Developer portfolio with modular UI, curated project metadata, and automated GitHub and coding-profile sync.",
-      "html_url": "https://github.com/svrkishore-glitch/portfolio",
-      "homepage": "https://svrkishore-glitch.github.io/portfolio/",
-      "language": "HTML",
-      "topics": [
-        "github-actions",
-        "github-pages",
-        "javascript",
-        "portfolio",
-        "python"
-      ],
-      "stargazers_count": 1,
-      "updated_at": "2026-11-28T10:05:58Z",
-      "pushed_at": "2026-11-28T10:08:23Z",
-      "overview": "Static personal developer portfolio showcasing featured backend, full-stack, and applied AI projects alongside synced coding profile snapshots (GitHub…",
-      "readmeSha": "260c39056a3a2c95feccdafcb571699966f763ea",
-      "readmePushedAt": "2026-11-28T10:08:23Z"
-    },
-    {
       "name": "landslide-monitoring-prototype",
       "description": "FastAPI and React/Vite prototype for landslide risk visualization with Open-Meteo weather integration and optional llama.cpp analysis.",
       "html_url": "https://github.com/svrkishore-glitch/landslide-monitoring-prototype",
@@ -243,5 +243,5 @@
       "readmePushedAt": "2026-11-28T09:34:34Z"
     }
   ],
-  "lastSynced": "2026-11-28T10:38:35Z"
+  "lastSynced": "2026-11-28T18:31:13Z"
 }
