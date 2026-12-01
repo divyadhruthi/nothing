@@ -1,6 +1,20 @@
 {
   "repos": [
     {
+      "name": "neetcode-submissions",
+      "description": "My NeetCode.io problem submissions",
+      "html_url": "https://github.com/svrkishore-glitch/neetcode-submissions",
+      "homepage": null,
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 0,
+      "updated_at": "2026-12-01T05:07:21Z",
+      "pushed_at": "2026-12-01T05:07:18Z",
+      "overview": "Synced automatically from NeetCode.io · Repository: neetcode-submissions",
+      "readmeSha": "0d241650a65321ae2e90f08774a0d6be1617f0e8",
+      "readmePushedAt": "2026-12-01T05:07:18Z"
+    },
+    {
       "name": "HR-Policy-RAG-Assistant",
       "description": "Reproducible HR policy RAG assistant powered by Streamlit, FAISS, HuggingFace embeddings, and Groq with eval fixtures and tests.",
       "html_url": "https://github.com/svrkishore-glitch/HR-Policy-RAG-Assistant",
@@ -76,10 +90,10 @@
       ],
       "stargazers_count": 1,
       "updated_at": "2026-11-28T10:39:33Z",
-      "pushed_at": "2026-11-29T15:35:40Z",
+      "pushed_at": "2026-11-30T19:16:42Z",
       "overview": "Static personal developer portfolio showcasing featured backend, full-stack, and applied AI projects alongside synced coding profile snapshots (GitHub…",
       "readmeSha": "260c39056a3a2c95feccdafcb571699966f763ea",
-      "readmePushedAt": "2026-11-29T15:35:40Z"
+      "readmePushedAt": "2026-11-30T19:16:42Z"
     },
     {
       "name": "backend_lab",
@@ -243,5 +257,5 @@
       "readmePushedAt": "2026-11-28T09:34:34Z"
     }
   ],
-  "lastSynced": "2026-11-30T14:38:12Z"
+  "lastSynced": "2026-12-01T05:14:05Z"
 }
