@@ -1,20 +1,6 @@
 {
   "repos": [
     {
-      "name": "neetcode-submissions",
-      "description": "My NeetCode.io problem submissions",
-      "html_url": "https://github.com/svrkishore-glitch/neetcode-submissions",
-      "homepage": null,
-      "language": "C++",
-      "topics": [],
-      "stargazers_count": 0,
-      "updated_at": "2026-12-01T05:07:21Z",
-      "pushed_at": "2026-12-03T15:43:53Z",
-      "overview": "Synced automatically from NeetCode.io · Repository: neetcode-submissions",
-      "readmeSha": "0d241650a65321ae2e90f08774a0d6be1617f0e8",
-      "readmePushedAt": "2026-12-03T15:43:53Z"
-    },
-    {
       "name": "HR-Policy-RAG-Assistant",
       "description": "Reproducible HR policy RAG assistant powered by Streamlit, FAISS, HuggingFace embeddings, and Groq with eval fixtures and tests.",
       "html_url": "https://github.com/svrkishore-glitch/HR-Policy-RAG-Assistant",
@@ -29,11 +15,25 @@
         "streamlit"
       ],
       "stargazers_count": 0,
-      "updated_at": "2026-11-28T12:48:28Z",
+      "updated_at": "2026-12-05T13:14:58Z",
       "pushed_at": "2026-11-28T09:56:20Z",
       "overview": "A Retrieval-Augmented Generation (RAG) HR policy chatbot built with Streamlit, LangChain, Hugging Face (all-MiniLM-L6-v2) embeddings, FAISS, and Groq…",
       "readmeSha": "31abc60773373f6c45b9383d71d6dde901220e50",
       "readmePushedAt": "2026-11-28T09:56:20Z"
+    },
+    {
+      "name": "neetcode-submissions",
+      "description": "My NeetCode.io problem submissions",
+      "html_url": "https://github.com/svrkishore-glitch/neetcode-submissions",
+      "homepage": null,
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 0,
+      "updated_at": "2026-12-01T05:07:21Z",
+      "pushed_at": "2026-12-03T15:43:53Z",
+      "overview": "Synced automatically from NeetCode.io · Repository: neetcode-submissions",
+      "readmeSha": "0d241650a65321ae2e90f08774a0d6be1617f0e8",
+      "readmePushedAt": "2026-12-03T15:43:53Z"
     },
     {
       "name": "Physics_project",
@@ -90,10 +90,10 @@
       ],
       "stargazers_count": 1,
       "updated_at": "2026-11-28T10:39:33Z",
-      "pushed_at": "2026-12-04T14:53:02Z",
+      "pushed_at": "2026-12-05T15:40:12Z",
       "overview": "Static personal developer portfolio showcasing featured backend, full-stack, and applied AI projects alongside synced coding profile snapshots (GitHub…",
       "readmeSha": "260c39056a3a2c95feccdafcb571699966f763ea",
-      "readmePushedAt": "2026-12-04T14:53:02Z"
+      "readmePushedAt": "2026-12-05T15:40:12Z"
     },
     {
       "name": "backend_lab",
@@ -257,5 +257,5 @@
       "readmePushedAt": "2026-11-28T09:34:34Z"
     }
   ],
-  "lastSynced": "2026-12-05T10:33:15Z"
+  "lastSynced": "2026-12-05T18:56:07Z"
 }
