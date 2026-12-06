@@ -90,10 +90,10 @@
       ],
       "stargazers_count": 1,
       "updated_at": "2026-11-28T10:39:33Z",
-      "pushed_at": "2026-12-05T15:40:12Z",
+      "pushed_at": "2026-12-06T15:41:08Z",
       "overview": "Static personal developer portfolio showcasing featured backend, full-stack, and applied AI projects alongside synced coding profile snapshots (GitHub…",
       "readmeSha": "260c39056a3a2c95feccdafcb571699966f763ea",
-      "readmePushedAt": "2026-12-05T15:40:12Z"
+      "readmePushedAt": "2026-12-06T15:41:08Z"
     },
     {
       "name": "backend_lab",
@@ -257,5 +257,5 @@
       "readmePushedAt": "2026-11-28T09:34:34Z"
     }
   ],
-  "lastSynced": "2026-12-06T08:45:23Z"
+  "lastSynced": "2026-12-06T17:29:44Z"
 }
