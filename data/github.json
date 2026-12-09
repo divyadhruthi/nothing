@@ -1,6 +1,20 @@
 {
   "repos": [
     {
+      "name": "FindBack-AI",
+      "description": null,
+      "html_url": "https://github.com/svrkishore-glitch/FindBack-AI",
+      "homepage": "https://findback-ai-tau.vercel.app",
+      "language": "TypeScript",
+      "topics": [],
+      "stargazers_count": 0,
+      "updated_at": "2026-12-09T10:39:54Z",
+      "pushed_at": "2026-12-09T10:53:41Z",
+      "overview": "FindBack AI is a campus and event Lost & Found operations platform built with Next.js App Router, TypeScript, Tailwind CSS, and Supabase. It separates public…",
+      "readmeSha": "378fb5273a601aced187c508ff6d8b04e0ccfcc4",
+      "readmePushedAt": "2026-12-09T10:53:41Z"
+    },
+    {
       "name": "HR-Policy-RAG-Assistant",
       "description": "Reproducible HR policy RAG assistant powered by Streamlit, FAISS, HuggingFace embeddings, and Groq with eval fixtures and tests.",
       "html_url": "https://github.com/svrkishore-glitch/HR-Policy-RAG-Assistant",
@@ -257,5 +271,5 @@
       "readmePushedAt": "2026-11-28T09:34:34Z"
     }
   ],
-  "lastSynced": "2026-12-09T02:32:51Z"
+  "lastSynced": "2026-12-09T15:26:27Z"
 }
